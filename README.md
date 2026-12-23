@@ -25,7 +25,7 @@
 
 ## Featured Projects
 
-**[🆁 ReacherX](https://github.com/VecterAI/reacher-x)** — Open-source network intelligence platform for discovering and connecting with the right people.
+**[🆁 ReacherX](https://github.com/VecterAI/reacher-x)** — An open-source Go-To-Market stack for everyone. People search, CRM, outreach, plus X and LinkedIn built right in. Backed by Convex Open Source program.
 
 [![Website](https://img.shields.io/badge/Website-ReacherX.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reacherx.com/)
 [![License](https://img.shields.io/badge/License-AGPL--3.0-000000?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/VecterAI/reacher-x/blob/main/LICENSE)

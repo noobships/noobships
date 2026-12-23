@@ -5,7 +5,7 @@
 **Building 🆁 ReacherX** | **Product Engineer** | **Designer** | **Open-Source Builder**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Email](https://img.shields.io/badge/Email-creativecoder.crco@gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=black)](mailto:creativecoder.crco@gmail.com)
+[![Email](https://img.shields.io/badge/Email-creativecoder.crco%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:creativecoder.crco@gmail.com)
 [![Azure AI Engineer](https://img.shields.io/badge/Microsoft_Certified-Azure_AI_Engineer-000000?style=for-the-badge&logo=microsoft&logoColor=white)](https://www.credly.com/badges/5996cc0f-bda2-4c83-a606-3b1b6c5a0219/public_url)
 
 </div>
@@ -18,19 +18,24 @@
 
 | **Focus Areas** | **Current Work** |
 | :--- | :--- |
-| **AI-powered developer tools** | Building cross-device testing automation |
-| **Video infrastructure** | Creating enhanced video players with dubbing/captions |
-| **Developer experience** | Making complex integrations simple and intuitive |
-| **Open source** | Building tools that solve real developer problems |
+| **Network Intelligence** | Building ReacherX |
+| **Data Visualization** | Building shadcn-echarts |
+| **Developer Experience** | Making complex integrations simple and intuitive |
+| **Open Source** | Building tools that solve real developer problems |
 
 ## Featured Projects
 
-**[⛡ TestSentry](https://github.com/noobships/test-sentry)** — Cross-device testing tool with AI-powered automation planned
+**[🆁 ReacherX](https://github.com/VecterAI/reacher-x)** — Open-source network intelligence platform for discovering and connecting with the right people.
 
-[![Live Demo](https://img.shields.io/badge/🚀_Try_Live-testsentry.devstool.dev-000000?style=for-the-badge)](https://testsentry.devstool.dev/)
-[![MIT License](https://img.shields.io/badge/License-MIT-white?style=for-the-badge&logo=opensourceinitiative&logoColor=black)](https://github.com/noobships/test-sentry/blob/main/LICENSE)
+[![Website](https://img.shields.io/badge/Website-ReacherX.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reacherx.com/)
+[![License](https://img.shields.io/badge/License-AGPL--3.0-000000?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/VecterAI/reacher-x/blob/main/LICENSE)
 
-**[🅳Player](https://devztool-d-player.vercel.app/)** — Video player with multi-language dubbing, custom styling, and YouTube integration *(in development)*
+**[◢&nbsp; shadcn-echarts](https://github.com/devs-tool/shadcn-echarts)** — Beautiful, customizable Apache ECharts components for shadcn/ui.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-View-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shadcn-echarts.vercel.app/)
+[![License](https://img.shields.io/badge/License-MIT-000000?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/devs-tool/shadcn-echarts/blob/main/LICENSE)
+
+**[🅳 DPlayer](https://devztool-d-player.vercel.app/)** — Video player with multilingual dubbing, captions, and YouTube integration. *(In development)*
 
 ## Favorite Stack
 
@@ -42,7 +47,7 @@
 
 | Design & Development | Productivity & AI |
 |:---|:---|
-| Figma • v0 • Cursor | Notion • T3 Chat |
+| Figma • Paper • v0 • Cursor • Claude Code • Codex | Notion • T3 Chat |
 
 ## Philosophy
 

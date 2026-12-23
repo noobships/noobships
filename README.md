@@ -2,15 +2,15 @@
 
 <div align="left">
 
-**Founder @ 🆁 ReacherX** | **Design Engineer** | **Building ∆ Agents through ∆ Agents**
+**Building 🆁 ReacherX** | **Product Engineer** | **Designer** | **Open-Source Builder**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Email](https://img.shields.io/badge/Email-creativecoder.crco@gmail.com-white?style=for-the-badge&logo=gmail&logoColor=black)](mailto:creativecoder.crco@gmail.com)
+[![Email](https://img.shields.io/badge/Email-creativecoder.crco@gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=black)](mailto:creativecoder.crco@gmail.com)
 [![Azure AI Engineer](https://img.shields.io/badge/Microsoft_Certified-Azure_AI_Engineer-000000?style=for-the-badge&logo=microsoft&logoColor=white)](https://www.credly.com/badges/5996cc0f-bda2-4c83-a606-3b1b6c5a0219/public_url)
 
 </div>
 
-> A Design Engineer obsessed with quality—it's my top priority, whether I'm working solo or with teams. I'm deeply passionate about **Software Development**, **Design**, **AI**, **Developer Tools**, and **Open Source**, and I thrive on building things that others **love** to use.
+> A Product Designer and Engineer obsessed with quality—it's my top priority, whether I'm working solo or with teams. I'm deeply passionate about **Software Development**, **Design**, **AI**, **Developer Tools**, and **Open Source**, and I thrive on building things that others **love** to use.
 >
 > I stay ahead of the curve, always exploring what's next in tech.
 
